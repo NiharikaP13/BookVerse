@@ -1,0 +1,39 @@
+# -----------------------------
+# Virtual Environment
+# -----------------------------
+venv/
+env/
+.env
+
+# -----------------------------
+# Python Cache Files
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# -----------------------------
+# Data Files
+# -----------------------------
+data/raw/*
+data/interim/*
+data/processed/*
+
+# Keep empty folders in Git
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# -----------------------------
+# IDE / OS Files
+# -----------------------------
+.vscode/
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
